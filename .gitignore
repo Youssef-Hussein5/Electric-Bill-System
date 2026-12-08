@@ -1,0 +1,9 @@
+﻿target/
+*.class
+*.jar
+.nb-gradle/
+nbproject/private/
+nbactions.xml
+nb-configuration.xml
+.ides/
+*.iml
