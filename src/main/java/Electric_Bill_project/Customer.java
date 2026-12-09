@@ -40,9 +40,10 @@ private List<Place> places  = new ArrayList<>();
 private List<Phone_number> phoneNumbers  = new ArrayList<>();
 /* @OneToMany(mappedBy = "customer", cascade = CascadeType.ALL, orphanRemoval = true)
 private List<Meter> meters  = new ArrayList<>();
+*/
 @OneToMany(mappedBy = "customer", cascade = CascadeType.ALL, orphanRemoval = true)
 private List<Bill> bills  = new ArrayList<>();
-*/
+
  
 
 // getters & setters
