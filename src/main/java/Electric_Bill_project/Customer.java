@@ -1,4 +1,5 @@
 package Electric_Bill_project;
+
 import jakarta.persistence.*;
 import java.util.ArrayList;
 import java.util.List;
@@ -19,9 +20,7 @@ private String Mname;
 @Column(nullable = false,length = 120)
 private String Lname;
 
-// --- Constructors ---
-    public Customer(Integer Customer_id, String Fname, String Mname, String Lname) {
-        this.Customer_id = Customer_id;
+    public Customer( String Fname, String Mname, String Lname) {
         this.Fname = Fname;
         this.Mname = Mname;
         this.Lname = Lname;
@@ -33,7 +32,6 @@ private String Lname;
 
 
 
-//One-to-Many Relation with Meter
 @OneToMany(mappedBy = "customer", cascade = CascadeType.ALL, orphanRemoval = true)
 private List<Place> places  = new ArrayList<>();
 @OneToMany(mappedBy = "customer", cascade = CascadeType.ALL, orphanRemoval = true)
@@ -45,7 +43,6 @@ private List<Bill> bills  = new ArrayList<>();
 */
  
 
-// getters & setters
 
     public Integer getCustomer_id() {
         return Customer_id;

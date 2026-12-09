@@ -30,13 +30,27 @@ private String Street_Name;
 
 @Column(nullable = false,length = 20 )
 private String Postal_Code;
+
+    public Place() {
+    }
+
+    public Place(PropertyType Property_Type, String City, String Street_Name, String Postal_Code, Customer customer) {
+        this.Property_Type = Property_Type;
+        this.City = City;
+        this.Street_Name = Street_Name;
+        this.Postal_Code = Postal_Code;
+        this.customer = customer;
+    }
  
-//Realtion many to one
+
+
+
+
 @ManyToOne
 @JoinColumn(name="Customer_id",nullable = false)
 @OnDelete(action=OnDeleteAction.CASCADE)
 private Customer customer;
-//Getters & Seters
+
     public Integer getPlace_Id() {
         return Place_Id;
     }
