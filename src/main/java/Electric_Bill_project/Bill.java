@@ -32,11 +32,20 @@ public class Bill {
     @ManyToOne
     @JoinColumn(name = "customer_id",nullable = false)
     private Customer customer;       //customer relation
-    /*
+    
     @ManyToOne
-    @JoinColumn(nullable = false)
-    private Meter Meter_Id;             //meter relation (dont forget make st and get)
-    */
+    @JoinColumn(name="Meter_Id",nullable = false)
+    private Meter meter ;             //meter relation
+
+    public void setMeter(Meter meter) {
+        this.meter = meter;
+    }
+
+    public Meter getMeter() {
+        return meter;
+    }
+    
+
     
     
     public Bill() {}            //constractor
@@ -112,13 +121,9 @@ public class Bill {
         this.customer = customer;
     }
 
-    public Customer getCustomer() {
-        return customer;
-    }
+   
 
-    public void setCustomer(Customer customer) {
-        this.customer = customer;
-    }
+   
     
     
 }
