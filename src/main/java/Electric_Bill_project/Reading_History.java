@@ -80,8 +80,7 @@ private Meter meter;
     public void setMeter(Meter meter) {
         this.meter = meter;
     }
-    private static final System.Logger LOG = System.getLogger(Reading_History.class.getName());
-
-
-
+   
+ 
+    
 }
