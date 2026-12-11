@@ -1,11 +1,9 @@
-//package
 package Electric_Bill_project;
 
-//Libraries
 import java.io.Serializable;
 import java.util.Objects;
 
-//class
+
 public class PhoneNumberId implements Serializable 
 {
     private String Pnumber;

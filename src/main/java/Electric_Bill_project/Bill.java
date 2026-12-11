@@ -1,4 +1,5 @@
 package Electric_Bill_project;
+
 import jakarta.persistence.*;
 import java.math.BigDecimal;
 import java.time.LocalDate;
@@ -25,11 +26,11 @@ public class Bill {
     private LocalDate Ending_Period = LocalDate.now();
     
     @ManyToOne
-    @JoinColumn(nullable = false)
+    @JoinColumn(name = "collector_id",nullable = false)
     private Collector Collector_Id;    //collector relation
     
     @ManyToOne
-    @JoinColumn(nullable = false)
+    @JoinColumn(name = "customer_id",nullable = false)
     private Customer customer;       //customer relation
     /*
     @ManyToOne
@@ -110,7 +111,14 @@ public class Bill {
     public void setCustomer(Customer customer) {
         this.customer = customer;
     }
-    
+
+    public Customer getCustomer() {
+        return customer;
+    }
+
+    public void setCustomer(Customer customer) {
+        this.customer = customer;
+    }
     
     
 }
