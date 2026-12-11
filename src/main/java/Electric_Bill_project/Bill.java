@@ -35,16 +35,16 @@ public class Bill {
     /*
     @ManyToOne
     @JoinColumn(nullable = false)
-    private Meter Meter_Id;             //meter relation
+    private Meter Meter_Id;             //meter relation (dont forget make st and get)
     */
     
     
-    public Bill() {
-    }
+    public Bill() {}            //constractor
+    
 
     public Integer getBill_number() {
         return Bill_number;
-    }
+    }                                                               // bil number
 
     public void setBill_number(Integer Bill_number) {
         this.Bill_number = Bill_number;
@@ -52,7 +52,7 @@ public class Bill {
 
     public BigDecimal getUnit_Cost() {
         return Unit_Cost;
-    }
+    }                                                                   //unit cost
 
     public void setUnit_Cost(BigDecimal Unit_Cost) {
         if (Unit_Cost == null || Unit_Cost.compareTo(BigDecimal.ZERO) <= 0) {
@@ -63,7 +63,7 @@ public class Bill {
 
     public BigDecimal getEAmount() {
         return EAmount;
-    }
+    }                                                                   //Eamount
 
     public void setEAmount(BigDecimal EAmount) {
         if (EAmount == null || EAmount.compareTo(BigDecimal.ZERO) <= 0) {
@@ -75,7 +75,7 @@ public class Bill {
     public String getProvider_Name() {
         return Provider_Name;
     }
-
+                                                                        //provider name
     public void setProvider_Name(String Provider_Name) {
         this.Provider_Name = Provider_Name;
     }
@@ -83,7 +83,7 @@ public class Bill {
     public LocalDate getStarting_Period() {
         return Starting_Period;
     }
-
+                                                                            //start period
     public void setStarting_Period(LocalDate Starting_Period) {
         this.Starting_Period = Starting_Period;
     }
@@ -91,7 +91,7 @@ public class Bill {
     public LocalDate getEnding_Period() {
         return Ending_Period;
     }
-
+                                                                    //end priod
     public void setEnding_Period(LocalDate Ending_Period) {
         this.Ending_Period = (Ending_Period != null) ? Ending_Period : LocalDate.now();
     }
@@ -99,9 +99,17 @@ public class Bill {
     public Collector getCollector_Id() {
         return Collector_Id;
     }
-
+                                                                //collector
     public void setCollector_Id(Collector Collector_Id) {
         this.Collector_Id = Collector_Id;
+    }                                                   
+
+    public Customer getCustomer() {
+        return customer;
+    }                                                   // customer
+
+    public void setCustomer(Customer customer) {
+        this.customer = customer;
     }
 
     public Customer getCustomer() {
