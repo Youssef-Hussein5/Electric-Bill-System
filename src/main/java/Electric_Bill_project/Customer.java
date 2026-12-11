@@ -36,11 +36,19 @@ private String Lname;
 private List<Place> places  = new ArrayList<>();
 @OneToMany(mappedBy = "customer", cascade = CascadeType.ALL, orphanRemoval = true)
 private List<Phone_number> phoneNumbers  = new ArrayList<>();
-/* @OneToMany(mappedBy = "customer", cascade = CascadeType.ALL, orphanRemoval = true)
+ @OneToMany(mappedBy = "customer", cascade = CascadeType.ALL, orphanRemoval = true)
 private List<Meter> meters  = new ArrayList<>();
 @OneToMany(mappedBy = "customer", cascade = CascadeType.ALL, orphanRemoval = true)
 private List<Bill> bills  = new ArrayList<>();
-*/
+
+    public List<Meter> getMeters() {
+        return meters;
+    }
+
+    public void setMeters(List<Meter> meters) {
+        this.meters = meters;
+    }
+
  
 
 

@@ -32,11 +32,19 @@ public class Bill {
     @ManyToOne
     @JoinColumn(name = "customer_id",nullable = false)
     private Customer customer;       //customer relation
-    /*
+    
     @ManyToOne
-    @JoinColumn(nullable = false)
-    private Meter Meter_Id;             //meter relation
-    */
+    @JoinColumn(name="Meter_Id",nullable = false)
+    private Meter meter ;             //meter relation
+
+    public void setMeter(Meter meter) {
+        this.meter = meter;
+    }
+
+    public Meter getMeter() {
+        return meter;
+    }
+    
     
     
     public Bill() {
